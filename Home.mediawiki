@@ -20,3 +20,5 @@ Link to Etherpad
 * [[Pangenome analysis]]
 * [[Comparison of two clustering methods]]
 * [[Conclusions]]
+
+== [[References]] ==
