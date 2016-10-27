@@ -13,7 +13,7 @@ Link to Etherpad
 * [[Quality control]]
 
 == Part 2 ==
-* [[Download reference genome from NCBI ]]
+* [[Download reference genomes from NCBI ]]
 * [[SNP-based phylogeny]]
 * [[Assembly]]
 * [[Annotation]]
