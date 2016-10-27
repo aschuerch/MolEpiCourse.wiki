@@ -11,7 +11,7 @@ Bash is a commonly-used shell that gives you the power to work with large text f
 
 [Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8)
 
-Download the Git for Windows ([https://git-for-windows.github.io/ installer ]).
+Download the Git for Windows [installer](https://git-for-windows.github.io/).
 Run the installer and follow the steps bellow:
 + Click on "Next".
 + Click on "Next".
