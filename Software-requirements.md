@@ -1,32 +1,32 @@
 To participate in this workshop, you will need access to the software described below. In addition, you will need Chrome as a web-browser.
 
-+Bash and git (see below)
-+FASTQC
-+Dendroscope
+* Bash and git (see below)
+* [FASTQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
+* [Dendroscope version 3] (http://dendroscope.org)
 
-There is a list of [[https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions common issues]] that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
+There is a list of [common issues]([https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions) that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
 
 
 Bash is a commonly-used shell that gives you the power to do simple tasks more quickly.
 
-#Windows
+# Windows
 
-[[https://www.youtube.com/watch?v=339AEqk9c-8 Video Tutorial ]]
+[Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8)
 
-Download the Git for Windows [[https://git-for-windows.github.io/ installer ]].
+Download the Git for Windows ([https://git-for-windows.github.io/ installer ]).
 Run the installer and follow the steps bellow:
-+Click on "Next".
-+Click on "Next".
-+Keep "Use Git from the Windows Command Prompt" selected and click on "Next". If you forgot to do this programs that you need for the workshop will not work properly. If this happens rerun the installer and select the appropriate option.
-+Click on "Next".
-+Keep "Checkout Windows-style, commit Unix-style line endings" selected and click on "Next".
-**Keep "Use Windows' default console window" selected and click on "Next".
-**Click on "Install".
-**Click on "Finish".
++ Click on "Next".
++ Click on "Next".
++ Keep "Use Git from the Windows Command Prompt" selected and click on "Next". If you forgot to do this programs that you need for the workshop will not work properly. If this happens rerun the installer and select the appropriate option.
++ Click on "Next".
++ Keep "Checkout Windows-style, commit Unix-style line endings" selected and click on "Next".
+* Keep "Use Windows' default console window" selected and click on "Next".
+* Click on "Install".
+* Click on "Finish".
 If your "HOME" environment variable is not set (or you don't know what this is):
 Open command prompt (Open Start Menu then type cmd and press [Enter])
 Type the following line into the command prompt window exactly as shown:
- setx HOME "%USERPROFILE%"
+ `setx HOME "%USERPROFILE%"`
 Press [Enter], you should see SUCCESS: Specified value was saved.
 Quit command prompt by typing exit then pressing [Enter]
 
