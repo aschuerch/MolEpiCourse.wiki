@@ -1,5 +1,4 @@
 Welcome to the MolEpiCourse wiki!
-<strong>MolEpi Example</strong>
 
 Link to Etherpad
 
@@ -9,7 +8,7 @@ Link to Etherpad
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
 * [[Working with files and directories]]
-* [[Sample retrieval with git]]
+* [[Clone repositories with git]]
 * [[FASTQ file format]]
 * [[Quality control]]
 
