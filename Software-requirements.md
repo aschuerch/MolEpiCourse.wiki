@@ -4,7 +4,7 @@ To participate in this workshop, you will need access to the software described 
 *FASTQC
 *Dendroscope
 
-We maintain a list of [[https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions common issues]] that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
+There is a list of [[https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions common issues]] that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
 
 
 Bash is a commonly-used shell that gives you the power to do simple tasks more quickly.
