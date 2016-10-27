@@ -5,7 +5,7 @@ To participate in this workshop, you will need access to the software described 
 * [Dendroscope version 3] (http://dendroscope.org)
 * [Chrome](https://www.google.com/chrome/browser/desktop/index.html)
 
-Bash is a commonly-used shell that gives you the power to do simple tasks more quickly.
+Bash is a commonly-used shell that gives you the power to work with large text files (such as sequencing files).
 
 # Windows
 
