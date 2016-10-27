@@ -1,11 +1,9 @@
-To participate in this workshop, you will need access to the software described below. In addition, you will need Chrome as a web-browser.
+To participate in this workshop, you will need access to the software described below. I
 
 * Bash and git (see below)
 * [FASTQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
 * [Dendroscope version 3] (http://dendroscope.org)
-
-There is a list of [common issues]([https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions) that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
-
+* [Chrome](https://www.google.com/chrome/browser/desktop/index.html)
 
 Bash is a commonly-used shell that gives you the power to do simple tasks more quickly.
 
@@ -41,3 +39,6 @@ The default shell in all versions of Mac OS X is Bash, so no need to install any
 #Linux
 
 The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing bash. There is no need to install anything.
+
+
+There is a list of [common issues](https://github.com/swcarpentry/workshop-template/wiki/Configuration-Problems-and-Solutions) that occur during installation as a reference for instructors that may be useful on the Configuration Problems and Solutions wiki page.
