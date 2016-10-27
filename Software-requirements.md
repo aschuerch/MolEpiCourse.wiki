@@ -9,7 +9,8 @@ There is a list of [[https://github.com/swcarpentry/workshop-template/wiki/Confi
 
 Bash is a commonly-used shell that gives you the power to do simple tasks more quickly.
 
-===Windows===
+#Windows
+
 [[https://www.youtube.com/watch?v=339AEqk9c-8 Video Tutorial ]]
 
 Download the Git for Windows [[https://git-for-windows.github.io/ installer ]].
@@ -31,10 +32,10 @@ Quit command prompt by typing exit then pressing [Enter]
 
 This will provide you with both Git and Bash in the Git Bash program.
 
-===Mac OS X===
+#Mac OS X
 
 The default shell in all versions of Mac OS X is Bash, so no need to install anything. You access Bash from the Terminal (found in /Applications/Utilities). See the Git installation video tutorial for an example on how to open the Terminal. You may want to keep Terminal in your dock for this workshop.
 
-===Linux===
+#Linux
 
 The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing bash. There is no need to install anything.
