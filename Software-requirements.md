@@ -1,4 +1,4 @@
-To participate in this workshop, you will need access to the software described below. I
+To participate in this workshop, you will need access to the software described below.
 
 * Bash and git (see below)
 * [FASTQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
