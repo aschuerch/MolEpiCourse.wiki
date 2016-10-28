@@ -1,5 +1,5 @@
 To participate in this workshop, you will need access to the software described below.
-In addition, you will need at least **3 Gb of free space**.
+In addition, you will need at least **3 Gb of free space** on your computer.
 
 * Bash and git (see below)
 * [FASTQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
