@@ -8,3 +8,8 @@
 + Line 4 encodes the quality values for the sequence in Line 2, and must contain the same number of symbols as letters in the sequence.
 + A FASTQ file can be viewed with `head filename` and `tail filename`
 + Lines can be counted by `wc filename`
+
+### Exercise:
+Calculate the theoretical coverage of the _M. tuberculosis_ genome (4.3Mb) of each sample with the formula 
+
+`coverage = (read count * read length ) / total genome size`
