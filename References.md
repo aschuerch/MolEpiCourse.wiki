@@ -16,3 +16,5 @@ Bioinformatics. 2014 Jul 15;30(14):2068-9. doi: 10.1093/bioinformatics/btu153. E
 https://github.com/jameshadfield/phandango/wiki
 
 D.H. Huson and C. Scornavacca, Dendroscope 3: An interactive tool for rooted phylogenetic trees and networks, Systematic Biology (2012).
+
+https://bitsandbugs.org/2013/11/20/how-to-do-a-dendroscope-tanglegram/
