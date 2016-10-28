@@ -1,8 +1,8 @@
-Welcome to the MolEpiCourse wiki!
+Practicum molecular epidemiology 2016
 
 Link to Etherpad
 
-== Part 1 and 2 ==
+== Outline ==
 * [[Software requirements]]
 * [[Introduction]]
 * [[Introducing the shell]]
