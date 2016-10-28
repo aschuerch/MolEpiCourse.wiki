@@ -2,23 +2,28 @@ Welcome to the MolEpiCourse wiki!
 
 Link to Etherpad
 
-== Part 1 ==
+== Part 1 and 2 ==
 * [[Software requirements]]
 * [[Introduction]]
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
 * [[Working with files and directories]]
 * [[Clone repositories with git]]
+
 * [[FASTQ file format]]
 * [[Quality control]]
 
-== Part 2 ==
 * [[Download reference genomes from NCBI ]]
 * [[SNP-based phylogeny]]
+
 * [[Assembly]]
+
 * [[Annotation]]
+
 * [[Pangenome analysis]]
+
 * [[Comparison of two clustering methods]]
+
 * [[Conclusions]]
 
 == [[References]] ==
