@@ -6,5 +6,5 @@
 
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Mycobacterium_tuberculosis/reference/GCF_000195955.2_ASM19595v2/GCF_000195955.2_ASM19595v2_genomic.fna.gz`
 
-+ `wc filename` gives information on size
-+ `grep pattern filename` selects lines in files that match patterns
++ `wc [filename]` gives information on size
++ `grep pattern [filename]` selects lines in files that match patterns
