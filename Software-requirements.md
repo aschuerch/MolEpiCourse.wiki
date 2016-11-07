@@ -37,7 +37,9 @@ This will provide you with both Git and Bash in the Git Bash program.
 #Mac OS X
 
 The default shell in all versions of Mac OS X is Bash, so no need to install anything. You access Bash from the Terminal (found in /Applications/Utilities). See the Git installation video tutorial for an example on how to open the Terminal. You may want to keep Terminal in your dock for this workshop.
+
 [Video Tutorial](https://www.youtube.com/watch?v=9LQhwETCdwY)
+
 For OS X 10.9 and higher, install Git for Mac by downloading and running the most recent "mavericks" installer from this list. After installing Git, there will not be anything in your /Applications folder, as Git is a command line program. For older versions of OS X (10.5-10.8) use the most recent available installer labelled "snow-leopard" available here. 
 
 #Linux
