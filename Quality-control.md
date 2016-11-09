@@ -8,5 +8,7 @@
 
 ### Exercise:
 Run FastQC from the command line with
+
 `fastqc [sample]`
+
 Open the output and discuss in pairs
