@@ -1,7 +1,6 @@
 Practicum molecular epidemiology 2016
 
 Link to Etherpad
-
 + learn how to navigate on the command line
 + download a git repository
 + what is the FASTQ file format?
