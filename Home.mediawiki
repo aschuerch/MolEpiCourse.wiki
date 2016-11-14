@@ -2,6 +2,17 @@ Practicum molecular epidemiology 2016
 
 Link to Etherpad
 
+- learn how to navigate on the command line
+- download a git repository
+- what is the FASTQ file format?
+- why is quality control necessary?
+- download a reference genome from NCBI
+- establish a SNP-based phylogeny
+- how does sequence assembly work?
+- how are proteins predicted from a DNA sequence?
+- what is the output of a pan-genome analysis?
+- how do different clustering methods compare to each other?
+
 == Outline ==
 * [[Software requirements]]
 * [[Introduction]]
