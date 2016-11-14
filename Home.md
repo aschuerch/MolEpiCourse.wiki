@@ -1,6 +1,8 @@
-Practicum molecular epidemiology 2016
+# Practicum molecular epidemiology 2016
 
 Link to Etherpad
+
+== Outline ==
 + learn how to navigate on the command line
 + download a git repository
 + what is the FASTQ file format?
@@ -12,28 +14,21 @@ Link to Etherpad
 + what is the output of a pan-genome analysis?
 + how do different clustering methods compare to each other?
 
-== Outline ==
+== Chapters ==
 * [[Software requirements]]
 * [[Introduction]]
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
 * [[Working with files and directories]]
 * [[Clone repositories with git]]
-
 * [[FASTQ file format]]
 * [[Quality control]]
-
 * [[Download reference genomes from NCBI ]]
 * [[SNP-based phylogeny]]
-
 * [[Assembly]]
-
 * [[Annotation]]
-
 * [[Pangenome analysis]]
-
 * [[Comparison of two clustering methods]]
-
 * [[Conclusions]]
 
 == [[References]] ==
