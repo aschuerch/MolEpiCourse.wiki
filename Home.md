@@ -11,7 +11,7 @@ Link to Etherpad
 * [[Clone repositories with git]]
 * What is the [[FASTQ file format]]?
 * [[Quality control]] and why it is necessary
-* [[Download reference genomes]] from NCBI
+* [[Download reference genomes from NCBI]]
 * How to establish a [[SNP-based phylogeny]] from read data
 * How sequence [[assembly]] works
 * [[Annotation]] - how are proteins predicted from a DNA sequence
