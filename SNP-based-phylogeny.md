@@ -22,3 +22,5 @@ Use the following input parameters:
 
 Put your e-mail address in the respective field
 
+**After the end of the analysis, download the newick file and save it to your work folder**
+
