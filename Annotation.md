@@ -13,6 +13,6 @@ Copy the first contig (fasta)
 
 Go to https://www.ncbi.nlm.nih.gov/orffinder/
 
-Predict ORF, with translation table 11
+Predict ORFs, with translation table 11
 
 Submit the longest ORF to BLAST
