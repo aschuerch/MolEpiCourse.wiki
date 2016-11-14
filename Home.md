@@ -3,31 +3,19 @@
 Link to Etherpad
 
 == Outline ==
-+ learn how to navigate on the command line
-+ download a git repository
-+ what is the FASTQ file format?
-+ why is quality control necessary?
-+ download a reference genome from NCBI
-+ establish a SNP-based phylogeny
-+ how does sequence assembly work?
-+ how are proteins predicted from a DNA sequence?
-+ what is the output of a pan-genome analysis?
-+ how do different clustering methods compare to each other?
-
-== Chapters ==
-* [[Software requirements]]
-* [[Introduction]]
+* [[Software requirements - to be completed before the practicum]]
+* [[Introduction of the data and the goals of the practicum]]
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
 * [[Working with files and directories]]
 * [[Clone repositories with git]]
-* [[FASTQ file format]]
-* [[Quality control]]
-* [[Download reference genomes from NCBI ]]
-* [[SNP-based phylogeny]]
-* [[Assembly]]
-* [[Annotation]]
-* [[Pangenome analysis]]
+* [[What is the FASTQ file format?]]
+* [[Quality control and why it is necessary]]
+* [[Download reference genomes from NCBI]]
+* [[How to establish a SNP-based phylogeny from read data]]
+* [[How sequence assembly works]]
+* [[Annotation - how are proteins predicted from a DNA sequence]]
+* [[What is the output of a pangenome analysis]]
 * [[Comparison of two clustering methods]]
 * [[Conclusions]]
 
