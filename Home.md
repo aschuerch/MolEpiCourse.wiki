@@ -4,12 +4,12 @@ Link to Etherpad
 
 == Outline ==
 * [[Software requirements ]]- to be completed before the practicum
-* [[Introduction of the data and the goals of the practicum]]
+* [[Introduction]] of the data and the goals of the practicum
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
 * [[Working with files and directories]]
 * [[Clone repositories with git]]
-* [[What is the FASTQ file format?]]
+* What is the [[FASTQ file format]]?
 * [[Quality control and why it is necessary]]
 * [[Download reference genomes from NCBI]]
 * [[How to establish a SNP-based phylogeny from read data]]
