@@ -12,4 +12,4 @@ Compare the pangenome clustering with the clustering based on SNPs and with the 
     - Patient C1 - sample ERR026481
     - Patient C2 - sample ERR026482
 
-Which transmission events are affirmed by the genomic data? Which one partially or not?
+Which transmission events are affirmed by the genomic data? Which ones partially or not?
