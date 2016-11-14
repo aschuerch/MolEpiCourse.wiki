@@ -5,5 +5,6 @@
 + An excellent step-by-step tutorial can be found [here](https://github.com/microgenomics/tutorials/blob/master/pangenome.md)
 
 ###Exercise
-Open phandango in Chrome,[http://jameshadfield.github.io/phandango/](http://jameshadfield.github.io/phandango/)
+Open phandango in Chrome, [http://jameshadfield.github.io/phandango/](http://jameshadfield.github.io/phandango/)
+
 Drop file `accessory_binary_genes.fa.newick` and then file `gene_absence_presence.csv`
