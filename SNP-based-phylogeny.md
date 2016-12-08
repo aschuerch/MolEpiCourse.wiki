@@ -23,5 +23,6 @@ Use the following input parameters:
 Put your e-mail address in the respective field
 
 **After the end of the analysis, download the newick file and save it to your work folder**
-You can view the phylogeny by opening it in Dendroscope.
 
+You can view the phylogeny by opening it in Dendroscope.
+What kind of transmission patterns are supported by the SNP tree?
