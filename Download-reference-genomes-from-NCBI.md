@@ -10,10 +10,15 @@
 Download the M.tuberculosis reference genome with:
 
 `ftp ftp.ncbi.nlm.nih.gov`
+
 After the prompt, type
+
 `cd /genomes/refseq/bacteria/Mycobacterium_tuberculosis/reference/GCF_000195955.2_ASM19595v2`
+
 `get GCF_000195955.2_ASM19595v2_genomic.fna.gz`
+
 To close the program, type
+
 `bye`
 
 From the file, find out how big the genome is.
