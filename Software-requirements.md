@@ -1,7 +1,7 @@
 To participate in this workshop, you will need access to the software described below.
 In addition, you will need at least **1 Gb of free space** on your computer and a working internet connection.
 
-* Bash and git (see below)
+* Bash and git (see below)*
 * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc) 
 * [Dendroscope version 3] (http://dendroscope.org)
 * [Chrome](https://www.google.com/chrome/browser/desktop/index.html)
@@ -10,7 +10,7 @@ In addition, you will need at least **1 Gb of free space** on your computer and 
 Make sure that you download and install the software correctly, and test if you are able to run the software. You might need to install additional software, such as [java](https://java.com/nl/download/), in order to run FastQC and Dendroscope.
 
 
-Bash is a commonly-used shell that gives you the power to work with large text files (such as sequencing files).
+* Bash is a commonly-used shell that gives you the power to work with large text files (such as sequencing files).
 
 # Windows
 
