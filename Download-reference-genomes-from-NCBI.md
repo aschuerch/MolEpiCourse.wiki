@@ -11,4 +11,4 @@ Download the M.tuberculosis reference genome with:
 
 `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/Mycobacterium_tuberculosis/reference/GCF_000195955.2_ASM19595v2/GCF_000195955.2_ASM19595v2_genomic.fna.gz`
 
-Find out how big the genome is from the file.
+From the file, find out how big the genome is.
