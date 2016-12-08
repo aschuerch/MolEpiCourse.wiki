@@ -1,4 +1,5 @@
 # Practicum molecular epidemiology of infectious diseases - 2016
+## Analysis of WGS data
 During the course, we use a collaborative editor for note-taking: 
 
 https://etherpad.net/p/20161212_MolEpi
