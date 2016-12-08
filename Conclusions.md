@@ -1,4 +1,4 @@
-Compare the pangenome clustering with the clustering based on SNPs and with the data from epidemiological contact tracing:
+Compare the pangenome clustering with the clustering based on SNPs or gene presence/absence and with the data from epidemiological contact tracing:
 
     - Patient A1 - sample ERR029207
     - Patient A2 - sample ERR029206
