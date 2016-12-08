@@ -1,6 +1,6 @@
 # Practicum molecular epidemiology 2016
+During the course, we use a collaborative editor for note-taking (https://etherpad.net/p/20161212_MolEpi)
 
-Link to Etherpad
 
 == Outline ==
 * [[Software requirements ]]- to be completed before the practicum
