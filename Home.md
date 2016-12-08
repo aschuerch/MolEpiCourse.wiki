@@ -3,7 +3,7 @@ During the course, we use a collaborative editor for note-taking (https://etherp
 
 
 == Outline ==
-* [[Software requirements ]]- to be completed before the practicum
+* [[Software requirements ]]- **to be completed before the practicum**
 * [[Introduction]] of the data and the goals of the practicum
 * [[Introducing the shell]]
 * [[Navigating files and directories]]
