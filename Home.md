@@ -20,6 +20,7 @@ https://etherpad.net/p/20161212_MolEpi
 * [[Annotation]] - how are proteins predicted from a DNA sequence
 * What is the output of a [[pangenome analysis]]
 * [[Comparison of two clustering methods]]
+* [[Data visualization]]
 * [[Conclusions]]
 
 == [[References]] ==
