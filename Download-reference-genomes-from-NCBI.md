@@ -1,7 +1,7 @@
 # Download reference genomes from NCBI
 
 + Reference sequences (incl. many pathogen genomes) are available at [NCBI's refseq database] (https://www.ncbi.nlm.nih.gov/refseq/)
-+ Programmatically down-loadable with `wget ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/[Species]/` of ftp
++ Programmatically down-loadable with `ftp` (file transfer protocol)
 + `wc [filename]` gives information on size
 + `grep pattern [filename]` selects lines in files that match patterns
 
@@ -11,7 +11,7 @@ Download the M.tuberculosis reference genome with:
 
 `ftp ftp.ncbi.nlm.nih.gov`
 
-After the prompt, type
+After the prompt for user (`anonymous`) and password (your email adress), type
 
 `cd /genomes/refseq/bacteria/Mycobacterium_tuberculosis/reference/GCF_000195955.2_ASM19595v2`
 
