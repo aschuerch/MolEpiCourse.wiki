@@ -1,7 +1,7 @@
 To participate in this workshop, you will need access to the software described below.
 In addition, you will need at least **1 Gb of free space** on your computer and a working internet connection.
 
-* Bash and git (see below)*
+* Bash and git (see installation instruction for different systems below)*
 * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc) 
 * [Dendroscope version 3] (http://dendroscope.org)
 * [Chrome](https://www.google.com/chrome/browser/desktop/index.html)
