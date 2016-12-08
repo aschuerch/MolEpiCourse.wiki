@@ -19,7 +19,7 @@ D.H. Huson and C. Scornavacca, Dendroscope 3: An interactive tool for rooted phy
 
 https://bitsandbugs.org/2013/11/20/how-to-do-a-dendroscope-tanglegram/
 
-Aanensen DM, Feil EJ, Holden MT, Dordel J, Yeats CA, et. al.; European SRL Working Group. Whole-Genome Sequencing for Routine Pathogen Surveillance in Public Health: a Population Snapshot of Invasive Staphylococcus aureus in Europe. MBio. 2016 May 5;7(3). pii: e00444-16. doi: 10.1128/mBio.00444-16.
+Silvia Argimón,  Khalil Abudahab​,  Richard J. E. Goater​,  Artemij Fedosejev​,  Jyothish Bhai​,  Corinna Glasner​,  Edward J. Feil​,  Matthew T. G. Holden​,  Corin A. Yeats​,  Hajo Grundmann​,  Brian G. Spratt​, David M. Aanensen​. Microreact: visualizing and sharing data for genomic epidemiology and phylogeography.Microbial Genomics, 2016 2. doi: 10.1099/mgen.0.000093
 
 www.microreact.org
 
