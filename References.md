@@ -18,3 +18,9 @@ https://github.com/jameshadfield/phandango/wiki
 D.H. Huson and C. Scornavacca, Dendroscope 3: An interactive tool for rooted phylogenetic trees and networks, Systematic Biology (2012).
 
 https://bitsandbugs.org/2013/11/20/how-to-do-a-dendroscope-tanglegram/
+
+Aanensen DM1, Feil EJ2, Holden MT3, Dordel J4, Yeats CA1, Fedosejev A1, Goater R5, Castillo-Ramírez S6, Corander J7, Colijn C8, Chlebowicz MA9, Schouls L10, Heck M10, Pluister G10, Ruimy R11, Kahlmeter G12, Åhman J12, Matuschek E12, Friedrich AW9, Parkhill J13, Bentley SD13, Spratt BG14, Grundmann H15; European SRL Working Group. Whole-Genome Sequencing for Routine Pathogen Surveillance in Public Health: a Population Snapshot of Invasive Staphylococcus aureus in Europe. MBio. 2016 May 5;7(3). pii: e00444-16. doi: 10.1128/mBio.00444-16.
+
+www.microreact.org
+
+
