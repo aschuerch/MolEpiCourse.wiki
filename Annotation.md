@@ -2,7 +2,7 @@
 
 + Genome annotation includes prediction of protein-coding genes, as well as other functional genome units such as structural RNAs, tRNAs, small RNAs, pseudogenes, control regions, direct and inverted repeats, insertion sequences, transposons and other mobile elements.
 + It often starts by identifying open reading frames
-+ Predicted sequences can further analysed with BLAST 
++ Predicted sequences are further analysed with BLAST 
 + Larger DNA sequences or genomes need automated prediction and annotation
 
 ###Exercise
