@@ -21,4 +21,8 @@ To close the program, type
 
 `bye`
 
-From the file, find out how big the genome is.
+Extract the file by typing
+
+`gunzip GCF_000195955.2_ASM19595v2_genomic.fna.gz`
+
+Find out how big the genome is.
