@@ -4,5 +4,5 @@ Visualization is frequently used to aid the interpretation of complex datasets. 
 ## Exercise.
 
 Upload one of the trees and the meta data file meta.csv to
-https://microreact.org/
+https://microreact.org/.
 Explore the location, time and further metadata and come to a conclusion of which transmission routes you think are likely.
