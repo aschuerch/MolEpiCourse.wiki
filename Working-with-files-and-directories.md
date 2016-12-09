@@ -1,6 +1,6 @@
 # Working With Files and Directories 	
 
-[https://swcarpentry.github.io/shell-novice/03-create/]
+https://swcarpentry.github.io/shell-novice/03-create/
 
 + `cp` old new copies a file.
 + `mkdir` path creates a new directory.
