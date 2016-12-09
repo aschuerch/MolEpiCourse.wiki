@@ -17,6 +17,7 @@ https://etherpad.net/p/20161212_MolEpi
 * [[Download reference genomes from NCBI]]
 * How to establish a [[SNP-based phylogeny]] from read data
 * How sequence [[assembly]] works
+* [[Finding things on the command line]]
 * [[Annotation]] - how are proteins predicted from a DNA sequence
 * What is the output of a [[pangenome analysis]]
 * [[Comparison of two clustering methods]]
