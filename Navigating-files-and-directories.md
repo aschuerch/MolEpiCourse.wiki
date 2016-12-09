@@ -1,6 +1,6 @@
 # Navigating Files and Directories
 
-[https://swcarpentry.github.io/shell-novice/02-filedir/]
+https://swcarpentry.github.io/shell-novice/02-filedir/
 
 + The file system is responsible for managing information on the disk.
 + Information is stored in files, which are stored in directories (folders).
