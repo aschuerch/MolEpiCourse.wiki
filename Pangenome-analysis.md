@@ -7,7 +7,10 @@
 ###Exercise
 Extract the gene of the previous exercise from two genomes.
 
-Align them at http://www.ebi.ac.uk/Tools/psa
+For this, we need to find gene names in the annotation files with grep:
+http://swcarpentry.github.io/shell-novice/07-find/
+
+Align them pairwise at http://www.ebi.ac.uk/Tools/psa
 
 ###Exercise
 Open phandango in Chrome, [http://jameshadfield.github.io/phandango/](http://jameshadfield.github.io/phandango/)
