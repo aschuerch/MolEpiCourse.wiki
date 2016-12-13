@@ -12,6 +12,8 @@ http://swcarpentry.github.io/shell-novice/07-find/
 
 Align them pairwise at http://www.ebi.ac.uk/Tools/psa
 
+If they match, mark them as present (1) in goo.gl/VTaHkI, else mark the gene that differs or is absent as 0.
+
 ###Exercise
 Open phandango in Chrome, [http://jameshadfield.github.io/phandango/](http://jameshadfield.github.io/phandango/)
 
