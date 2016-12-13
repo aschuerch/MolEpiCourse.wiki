@@ -6,11 +6,13 @@
 
 
 
-### Exercise:
+### Clone:
 
 To get a copy of the sequencing files, clone this repository with
 
 `git clone https://github.com/aschuerch/MolEpiCourse.git`
+
+### Update:
 
 Update the repository with
 
