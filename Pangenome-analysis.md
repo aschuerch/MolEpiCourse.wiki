@@ -5,7 +5,7 @@
 + An excellent step-by-step tutorial can be found [here](https://github.com/microgenomics/tutorials/blob/master/pangenome.md)
 
 ###Exercise
-Extract the gene of the previous exercise from two genomes.
+Extract genes recB, rubA and dnaA from two genomes.
 
 For this, we need to find gene names in the annotation files with grep:
 http://swcarpentry.github.io/shell-novice/07-find/
